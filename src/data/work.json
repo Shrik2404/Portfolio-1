@@ -1,0 +1,28 @@
+{
+  "label": "Selected work",
+  "headline": "Pieces worth opening",
+  "subhead": "Placeholder projects with atmosphere. Replace with real case studies and screenshots.",
+  "items": [
+    {
+      "title": "Lumen Studio",
+      "summary": "A collaborative canvas for product teams — realtime presence, typed comments, and export that doesn’t break layouts.",
+      "meta": "Product · Frontend · 2025",
+      "image": "https://images.unsplash.com/photo-1558591710-4b4a1ae0f04d?auto=format&fit=crop&w=1200&q=80",
+      "imageAlt": "Abstract light gradients suggesting a collaborative canvas"
+    },
+    {
+      "title": "Echo Routing",
+      "summary": "Intelligent request routing for multi-tenant APIs. Quiet in the happy path; loud and useful when things fail.",
+      "meta": "Platform · Backend · 2024",
+      "image": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
+      "imageAlt": "Abstract fluid forms suggesting networked systems"
+    },
+    {
+      "title": "Field Notes API",
+      "summary": "Structured capture for field research — offline-first sync with conflict-aware merges.",
+      "meta": "Mobile · Data · 2024",
+      "image": "https://images.unsplash.com/photo-1550684848-fac1c5b4e853?auto=format&fit=crop&w=1200&q=80",
+      "imageAlt": "Soft geometric color fields suggesting structured capture"
+    }
+  ]
+}

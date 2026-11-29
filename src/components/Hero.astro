@@ -1,0 +1,34 @@
+---
+import site from "../data/site.json";
+---
+
+<header class="hero">
+  <div class="hero-media" aria-hidden="true">
+    <canvas id="starfield"></canvas>
+    <div class="ridgeline"></div>
+  </div>
+  <div class="hero-nav">
+    <strong>{site.name}</strong>
+    <nav aria-label="Primary" class="hero-nav-links">
+      {site.nav.map((item) => <a href={item.href}>{item.label}</a>)}
+    </nav>
+  </div>
+  <div class="hero-content">
+    <h1>{site.name}</h1>
+    <p class="hero-line">{site.tagline}</p>
+    <div class="hero-actions">
+      {
+        site.ctas.map((cta) => (
+          <a
+            class={cta.variant === "ghost" ? "btn btn-ghost" : "btn"}
+            href={cta.href}
+          >
+            {cta.label}
+          </a>
+        ))
+      }
+    </div>
+  </div>
+</header>
+
+<script src="../scripts/starfield.js"></script>

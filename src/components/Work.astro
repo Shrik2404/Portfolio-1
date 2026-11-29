@@ -1,0 +1,27 @@
+---
+import work from "../data/work.json";
+---
+
+<section id="work">
+  <div class="wrap">
+    <p class="label">{work.label}</p>
+    <h2 class="section-head">{work.headline}</h2>
+    <p class="section-sub">{work.subhead}</p>
+    <div class="work-list">
+      {
+        work.items.map((item) => (
+          <article class="work-item">
+            <div class="work-visual">
+              <img src={item.image} alt={item.imageAlt} loading="lazy" />
+            </div>
+            <div class="work-copy">
+              <h3>{item.title}</h3>
+              <p>{item.summary}</p>
+              <p class="work-meta">{item.meta}</p>
+            </div>
+          </article>
+        ))
+      }
+    </div>
+  </div>
+</section>
