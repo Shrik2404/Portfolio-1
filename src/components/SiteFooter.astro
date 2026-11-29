@@ -1,0 +1,9 @@
+---
+import site from "../data/site.json";
+const year = new Date().getFullYear();
+---
+
+<footer class="site-footer">
+  <span>{site.footerNote}</span>
+  <span>© {year} {site.name}</span>
+</footer>

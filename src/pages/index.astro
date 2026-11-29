@@ -1,0 +1,17 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import Hero from "../components/Hero.astro";
+import Work from "../components/Work.astro";
+import About from "../components/About.astro";
+import SiteFooter from "../components/SiteFooter.astro";
+import site from "../data/site.json";
+---
+
+<BaseLayout title={site.title} description={site.tagline}>
+  <Hero />
+  <main>
+    <Work />
+    <About />
+  </main>
+  <SiteFooter />
+</BaseLayout>
